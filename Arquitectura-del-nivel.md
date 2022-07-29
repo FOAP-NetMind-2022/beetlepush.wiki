@@ -3,7 +3,7 @@ Creo que no se puede aprovechar al 100% la estructura de levels.
 **boardMarkup** : determina cómo se dibuja el ejercicio
 **selector**: Indica el selector válido, hace que "bailen" las verduras y platos.
 
-`  {`
+``` {
     `helpTitle: "Select elements by their type",`
     `selectorName: "Type Selector",`
     `doThis: "Select the plates",`
@@ -18,7 +18,7 @@ Creo que no se puede aprovechar al 100% la estructura de levels.
     `<plate/>`
     `<plate/>`
     ```
-  `},`
+  `},```
 
 Creo que sería más adecuado algó asi:
 
