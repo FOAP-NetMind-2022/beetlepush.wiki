@@ -18,14 +18,15 @@ Creo que no se puede aprovechar al 100% la estructura de levels.
     `<plate/>`
     `<plate/>`
     ```
-  `},```
+  },```
 
 Creo que sería más adecuado algó asi:
 
-`**selector**: "const grass_solution = ["ladybug", "ladybug", "ladybug"]`
-`**boardMarkup": ` const grass = ["ladybug", "ladybug"]``
-`**doThis**: "Use <b>push</b> to add a ladybug at the end of the array",`
-
+```
+selector: "const grass_solution = ["ladybug", "ladybug", "ladybug"]
+boardMarkup": ` const grass = ["ladybug", "ladybug"]
+doThis: "Use <b>push</b> to add a ladybug at the end of the array"
+```
 Luego, en restaurantjs, después de que el usuario escriba la solución y le de al ENTER:
 
 0. Pintar tantas posiciones de césped como elementos hay en el array. Además, el elemento del array ya es la imagen que debe pintarse. 
