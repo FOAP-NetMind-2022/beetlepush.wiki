@@ -1,4 +1,4 @@
-## Paso 0 - Crear la issue
+## Paso 0 - CREAR LA ISSUE
 
 - Crear una issue de tipo BUG o EHANCMENT , con lo que se quiere arreglar o implementar
 - Sed muy claros con lo que se quiere conseguir sin dar detalles técnicos profundos. Las capturas de pantalla y esquemas pueden ayudar mucho.
