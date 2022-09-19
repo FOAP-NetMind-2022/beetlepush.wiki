@@ -1,44 +1,76 @@
-Creo que no se puede aprovechar al 100% la estructura de levels.
+# How to request a new level
 
-**boardMarkup** : determina cómo se dibuja el ejercicio
-**selector**: Indica el selector válido, hace que "bailen" las verduras y platos.
+ { 
+      helpTitle: "Add an element at the end of the array, ", 
+      selectorName: "Push() method",
+      doThis: "Insert the 'ladybug' at the end of the array",
+      selector: ".dance",
+      syntax: "push();",
+      regExp: "myGrass\.push.*ladybug",
+      //add link in the help page
+      help: "The push() method adds new items to the end of an array. It changes the length of the original array. ",
+      examples: [
+        '<strong>1</strong>const fruits = ["Banana", "Orange", "Apple"]; <br> <strong>2</strong> fruits.push("Kiwi"); <br> <strong>3</strong> console.log(fruits);',
+        '<strong>TERMINAL</strong><br>  <div class="console-wrapper"> ["Banana", "Orange", "Apple", "Kiwi"] </div>',
+      ],
+      solutionIsArray: true, // indicar si la solución es un array
+      variableToCheck: "myGrass", // la variable que vamos a evaluar y que debe llenar el usuario para saber si el ejercicio es correcto
+      myGrass :"var myGrass = ['ladybug','ladybug','ladybug','ladybug'];\n\nmyGrass.push();",
+      myGrassSolution : ['ladybug','ladybug','ladybug','ladybug','ladybug'], // si es un array, colocal sus elementos separados por comas
+      completed: false,
+      userSolution: "",
+      boardMarkup: `
+        <bracket>
+          <grass>
+            <ladybug>
+          </grass>
+          <grass>
+            <ladybug>
+          </grass>
+          <grass>
+            <ladybug>
+          </grass>
+          <grass>
+            <ladybug>
+          </grass>
+        </bracket>
+  
+        <grass>
+          <ladybug class="dance">
+        </grass>
+      `,
+      boardMarkupSolution: ` 
+        <bracket>
+          <grass>
+            <ladybug class="dance">
+          </grass>
+          <grass>
+            <ladybug class="dance">
+          </grass> 
+          <grass>
+            <ladybug class="dance">
+          </grass>
+          <grass>
+            <ladybug class="dance">
+          </grass>
+          <grass>
+            <ladybug class="dance">
+          </grass>
+        </bracket>
+    `,
+    instructions: "<div>To pass this level you need to use <strong>push()</strong> <i>method</i> to add a new <strong>'ladybug'</strong>at the end of the <i>array</i> <strong>'myGrass'</strong>.<br><br><i>Example:</i>&nbsp<strong>myGrass.push('ladybug');</strong></div>"
+    ,
+    contextInstructions: "<div>Welcome to BeetlePush, a game where you learn how to code array methods in Javascript!</div>"
+  },
 
-``` {
-    `helpTitle: "Select elements by their type",`
-    `selectorName: "Type Selector",`
-    `doThis: "Select the plates",`
-    `selector: "plate",`
-    `syntax: "A",`
-    `help: "Selects all elements of type <strong>A</strong>. Type refers to the type of tag, so <tag>div</tag>, <tag>p</tag> and <tag>ul</tag> are all different element types.",`
-    `examples: [`
-      `'<strong>div</strong> selects all <tag>div</tag> elements.',`
-      `'<strong>p</strong> selects all <tag>p</tag> elements.',`
-    `],`
-    `boardMarkup: ``
-    `<plate/>`
-    `<plate/>`
-    ```
-  },```
+## Fields
 
-Creo que sería más adecuado algó asi:
-
-```
-selector: "const grass_solution = ["ladybug", "ladybug", "ladybug"]
-boardMarkup": ` const grass = ["ladybug", "ladybug"]
-doThis: "Use <b>push</b> to add a ladybug at the end of the array"
-```
-
-```
-selector: "const grass_solution = ["ant"]
-boardMarkup": ` const grass = ["ladybug", "beetle", "ant"]
-doThis: "Use <b>filter</b> to filter all the ladybug"
-```
-
-Luego, en restaurantjs, después de que el usuario escriba la solución y le de al ENTER:
-
-0. Pintar tantas posiciones de césped como elementos hay en el array. Además, el elemento del array ya es la imagen que debe pintarse. 
-1. Usar eval() sobre lo que ha escrito el usuario
-2. Comprobar si los array grass_solution y grasss son idénticos: https://masteringjs.io/tutorials/fundamentals/compare-arrays
-3. En el caso que sean idénticos, dar el ejercicio por bueno. En caso contrario, no.
-
-
+helpTitle: Brief description of the level
+myGrass: All the initial code to be loaded for this level, it will be placed into JavaScript Editor.
+myGrassSolution: What's result is expected after evaluating the variable in the field **variableToCheck**. 
+completed: Set it to false
+userSolution: Set it to empty string
+boardMarkup: How bugs will be displayed when level is loaded
+boardMarkupSolution: How the bugs will be displayed after the level is solved
+instructions: Be clear and concise. What has to do the user to pass the level?
+contextInstructions: Here you may give some lore about bugs or whatever you feel it's worth to know
