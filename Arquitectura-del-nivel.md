@@ -1,5 +1,5 @@
 # How to request a new level
-
+```
  { 
       helpTitle: "Add an element at the end of the array, ", 
       selectorName: "Push() method",
@@ -62,15 +62,16 @@
     ,
     contextInstructions: "<div>Welcome to BeetlePush, a game where you learn how to code array methods in Javascript!</div>"
   },
+```
 
 ## Fields
 
-helpTitle: Brief description of the level
-myGrass: All the initial code to be loaded for this level, it will be placed into JavaScript Editor.
-myGrassSolution: What's result is expected after evaluating the variable in the field **variableToCheck**. 
-completed: Set it to false
-userSolution: Set it to empty string
-boardMarkup: How bugs will be displayed when level is loaded
-boardMarkupSolution: How the bugs will be displayed after the level is solved
-instructions: Be clear and concise. What has to do the user to pass the level?
-contextInstructions: Here you may give some lore about bugs or whatever you feel it's worth to know
+**helpTitle**: Brief description of the level  
+**myGrass**: All the initial code to be loaded for this level, it will be placed into JavaScript Editor.  
+**myGrassSolution**: What's result is expected after evaluating the variable in the field **variableToCheck**.   
+**completed**: Set it to false  
+**userSolution**: Set it to empty string  
+**boardMarkup**: How bugs will be displayed when level is loaded  
+**boardMarkupSolution**: How the bugs will be displayed after the level is solved  
+**instructions**: Be clear and concise. What has to do the user to pass the level?  
+**contextInstructions**: Here you may give some lore about bugs or whatever you feel it's worth to know  
