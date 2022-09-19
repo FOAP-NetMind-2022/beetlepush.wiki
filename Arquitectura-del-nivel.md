@@ -67,6 +67,15 @@
 ## Fields
 
 **helpTitle**: Brief description of the level  
+**selectorName**: Method() method
+**doThis**: Concise and short statement about WHAT the user must achieve in this level.
+**selector**: CSS selector. Will make the bugs dance.
+**syntax**: This string would be displayed in Level Selection
+**regExp**: User's input will be tested against this regex. 
+**help**: Concise statement about WHAT this array method does.  
+**examples**: An example about how to use the array method. Please follow guidelines about structure.  
+**solutionIsArray**: deprecated, don't use it  
+**variableToCheck**: What variable of initial code (myGrass) would be evaluated to check if it is equal to MyGrassSoltuion  
 **myGrass**: All the initial code to be loaded for this level, it will be placed into JavaScript Editor.  
 **myGrassSolution**: What's result is expected after evaluating the variable in the field **variableToCheck**.   
 **completed**: Set it to false  
