@@ -1,4 +1,8 @@
 # How to request a new level
+
+1. Create a new issue. For example, issue-new-level-method-name 
+2. Create a new level at js/levels.js. 
+3. Modify js/translations.js for at least the English language
 ```
  { 
       helpTitle: "Add an element at the end of the array, ", 
