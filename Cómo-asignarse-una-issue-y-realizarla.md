@@ -2,6 +2,7 @@
 
 - Crear una issue de tipo BUG o EHANCMENT , con lo que se quiere arreglar o implementar
 - Sed muy claros con lo que se quiere conseguir sin dar detalles técnicos profundos. Las capturas de pantalla y esquemas pueden ayudar mucho.
+- Podéis interpelar a los compañero/as para pedir opinión, ejemplos, ayuda técnica, etc. Esto lo podéis hacer durante todo el proceso. Recordad que podéis nombrar a alguien con al '@': ejemplo: @omiras
 
 ## Paso 1 - LA ASIGNACIÓN
 
