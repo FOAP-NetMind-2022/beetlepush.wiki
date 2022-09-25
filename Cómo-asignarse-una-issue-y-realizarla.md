@@ -12,7 +12,9 @@
 ## Paso 2 - EL DESARROLLO
 
 - Clone del proyecto
-- Crear una rama: `git branch issue-X`, donde X es el nombre de la rama
+- Crear una rama: `git branch issue-X`, donde X es el nombre de la rama. Alternativamente, podéis crear la rama desde gitHub y dejar el nombre que le pone GitHub, es más cómodo:
+![image](https://user-images.githubusercontent.com/3286458/192140284-39ebadc2-4ae1-4526-8395-943154add555.png)
+
 - Implementar la issue. Haced push SOLAMENTE a vuestra rama, nunca la rama main, por favor. 
 - Se puede pedir feedback a @omiras o compañeros durante todo el proceso
 
